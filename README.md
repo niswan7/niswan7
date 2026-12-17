@@ -1,138 +1,151 @@
-# Hi, I'm **Shamil Niswan** 👋
 
-### Junior Software Engineer @ KernalScape | B.Tech Information Technology Student @ CUSAT (CUCEK) | Full Stack Developer
+# Hi, I'm Shamil Niswan 👋
 
-I'm a Full Stack Developer with a passion for building scalable web applications, solving real-world problems, and continuously learning new technologies. I enjoy working across the entire software development lifecycle—from designing user interfaces to developing backend services and deploying applications.
+**Junior Software Engineer @ KernalScape | B.Tech Information Technology @ CUSAT (CUCEK) | Full Stack Developer**
 
----
-
-## 🚀 About Me
-
-* 💼 **Junior Software Engineer** at **KernalScape**
-* 🎓 B.Tech Information Technology student at **CUSAT (CUCEK)**
-* 💻 Passionate about Full Stack Web Development
-* 🌱 Currently exploring **System Design, Cloud Computing, AI, and AR/VR**
-* 🎮 Interested in C++ Graphics Programming and Game Development
-* 🤝 Enjoy collaborating on impactful software projects
-* 📚 Committed to continuous learning and professional growth
+I'm a Full Stack Developer passionate about building scalable web applications, solving real-world problems, and exploring emerging technologies. I enjoy working across frontend development, backend engineering, and software deployment.
 
 ---
 
-## 🛠️ Technical Skills
+## About Me
 
-### Languages
+- Junior Software Engineer at **KernalScape**
+- B.Tech Information Technology student at **CUSAT (CUCEK)**
+- Passionate about Full Stack Development and Software Engineering
+- Currently exploring System Design, Cloud Computing, AI, and AR/VR
+- Interested in C++ Graphics Programming and Game Development
+- Committed to continuous learning and professional growth
+
+---
+
+## Technical Skills
+
+### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,c,js,ts,python,php" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,js,ts,python,php" />
 </p>
 
-### Frontend
+### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css" />
 </p>
 
-### Backend
+### Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### Database
+### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,npm" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,npm" />
 </p>
 
 ---
 
-# 💼 Professional Experience
+## Professional Experience
 
-### Junior Software Engineer — KernalScape
+### Junior Software Engineer | KernalScape
 
-* Contributing to the development and maintenance of modern web applications.
-* Working with frontend and backend technologies to build scalable software solutions.
-* Collaborating with senior developers throughout the software development lifecycle.
-* Participating in feature implementation, debugging, testing, and deployment.
-
----
-
-# 🚀 Featured Projects
-
-## 🏛 IIIT Kottayam Official Website *(Professional Project – KernalScape)*
-
-Contributed to the development of the official **IIIT Kottayam website** as part of the KernalScape development team.
-
-### Contributions
-
-* Developed and enhanced frontend components using React.
-* Implemented responsive user interfaces.
-* Integrated backend APIs.
-* Fixed bugs and improved existing features.
-* Collaborated with the development team to deliver production-ready functionality.
-
-**Tech Stack:** React • TypeScript • Node.js • Express • REST APIs
+- Develop and maintain modern web applications.
+- Work across frontend and backend technologies.
+- Collaborate with developers throughout the software development lifecycle.
+- Participate in feature implementation, API integration, debugging, testing, and deployment.
 
 ---
 
-## 🚗 Driving School Management System
+## Featured Projects
 
-A full-stack web application for managing student registrations, instructors, driving schedules, payments, and administration.
+### IIIT Kottayam Official Website
+**Professional Project | KernalScape**
 
-**Tech Stack:** React • Node.js • Express • MongoDB
+Contributed to the development of the official IIIT Kottayam website as part of the KernalScape development team.
 
----
+**Key Contributions:**
 
-## 🛒 Smart Delivery Platform
+- Developed and enhanced frontend components.
+- Implemented responsive user interfaces.
+- Integrated backend APIs.
+- Resolved bugs and improved existing functionality.
+- Collaborated with the development team.
 
-A scalable multi-role delivery platform supporting customers, vendors, administrators, and delivery partners.
-
-**Tech Stack:** React • Express • MongoDB • REST APIs
-
----
-
-## 🌦 Weather Forecast Web App
-
-A responsive weather forecasting application built using the OpenWeather API.
-
-**Tech Stack:** React • TypeScript • Vite
+**Tech Stack:** React, TypeScript, Node.js, Express, REST APIs
 
 ---
 
-## 🎮 3D Maze Game
+### Driving School Management System
 
-A C++ graphics project featuring:
+A full-stack web application designed to streamline driving school operations, including student registration, instructor allocation, schedule management, payments, and administration.
 
-* Multiple Levels
-* Time-based Checkpoints
-* Death Mechanics
-* Maze Navigation
-* Progressive Difficulty
-
-**Tech Stack:** C++ • OpenGL • Computer Graphics
-
+**Tech Stack:** React, Node.js, Express, MongoDB
 
 ---
-## 🌐 Connect With Me
+
+### Smart Delivery Platform
+
+A multi-role delivery management platform supporting customers, vendors, administrators, and delivery partners.
+
+**Tech Stack:** React, Express, MongoDB, REST APIs
+
+---
+
+### Weather Forecast Web App
+
+A responsive weather forecasting application that provides weather information through the OpenWeather API.
+
+**Tech Stack:** React, TypeScript, Vite, REST API
+
+---
+
+### 3D Maze Game
+
+An interactive 3D maze game developed using C++ and OpenGL, featuring:
+
+- Multiple levels
+- Time-based checkpoints
+- Death mechanics
+- Maze navigation
+- Progressive difficulty
+
+**Tech Stack:** C++, OpenGL, Computer Graphics
+
+---
+
+## Areas of Interest
+
+- Full Stack Web Development
+- Software Engineering
+- Artificial Intelligence
+- System Design
+- Cloud Computing
+- Computer Graphics
+- Game Development
+- Augmented and Virtual Reality
+
+---
+
+## Connect With Me
 
 <p>
-
-<a href="https://github.com/niswan7">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/shamil-niswan-tkc">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
+  <a href="https://github.com/niswan7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/shamil-niswan-tkc">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
-* **GitHub:** https://github.com/niswan7
-* **LinkedIn:** https://linkedin.com/in/shamil-niswan-tkc
+---
 
+<p align="center">
+  Learn. Build. Improve.
+</p>
